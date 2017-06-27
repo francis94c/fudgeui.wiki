@@ -5,4 +5,7 @@ Fork the this repository into your account and add an upstream linking back to t
 
 When you are done with the above step, please branch off develop branch to add new features or work on the develop branch if you intend to fix bugs.
 
-*Project's Concept
+* Project's Concept
+Inspired by the cumbersome nature of writing complex HTML documents along side php in the same php file that are meant to behave dynamically with java script on a browser has riven me to create this repository. also having to remember all the bootstrap classes and their structure some times can be (... i forgot what to put here... sorry). this library will help do all these UI tasks all with php using OOP.
+
+* Files and Purposes
