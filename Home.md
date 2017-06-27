@@ -11,3 +11,5 @@ When you are done with the above step, please branch off develop branch to add n
 Inspired by the cumbersome nature of writing complex HTML documents along side php in the same php file that are meant to behave dynamically with java script on a browser has riven me to create this repository. also having to remember all the bootstrap classes and their structure some times can be (... i forgot what to put here... sorry). this library will help do all these UI tasks all with php using OOP.
 
 * Files and Purposes
+
+[HTML.php](https://github.com/francis94c/fudgeui/wiki/HTML.php)
