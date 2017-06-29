@@ -1,1 +1,0 @@
-This php file contains all OOP implementation of HTML tags as well as HTML5.
